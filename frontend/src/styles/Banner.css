@@ -1,0 +1,123 @@
+.top-banner {
+    background-color: green;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 30px;
+    /* padding-left: 10%;
+    padding-right: 10%; */
+
+}
+
+.search-bar {
+    align-self: center;
+    width: 300px;
+    height: 30px;
+    border: 0 solid;
+    border-radius: 30px;
+    padding-left: 5%;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdownbtn {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdownbtn {
+    background-color: #555;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #333;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a {
+    background-color: #555;
+}
+
+.dropdown .dropdown-content {
+    display: block;
+}
+
+.dropdown-content:hover .dropdown{
+    background-color: #222;
+}
+
+/* .top-banner {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home-button {
+    font-size: 1.5em;
+    cursor: pointer;
+} */
+
+/* Secondary Banner */
+.secondary-banner {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+}
+
+.secondary-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.secondary-nav li {
+    margin: 0 15px;
+}
+
+.secondary-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+.secondary-nav a:hover {
+    text-decoration: underline;
+}
+
+.not-found-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.not-found-title {
+    padding: 20px;
+    margin: 10px;
+}
